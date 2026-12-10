@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "2.44.4"
+  version: "2.44.5"
   llvm_version: "16.0"
   vc_intrinsics_version: "0.25.0"
   opencl_clang_commit: "07e7c931d8bdb38549a907cf04fd06a278f7cdce"
@@ -13,7 +13,7 @@ package:
 source:
   - url: https://github.com/intel/intel-graphics-compiler/archive/v${{ version }}.tar.gz
     target_directory: igc
-    sha256: 08a79bbbbbef31d368c9beea71795843e746819d3bcf40f6c36bf6dd4a4d3f2f
+    sha256: 4f58cda9f0ad7ac7f2c91d4d19f063c87ec344da22ce38c4a6bc1fa8d2b1cb00
     patches:
       # IGC clears CMAKE_CXX_FLAGS/CMAKE_C_FLAGS but never re-appends the saved
       # USER_*_FLAGS, dropping the compiler's -isystem $PREFIX/include so the
